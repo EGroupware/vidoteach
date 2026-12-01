@@ -2799,3 +2799,10 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
   border: 0; background: none;
   clip-path: circle(41% at 50% 45%); transform: scale(1.22); transform-origin: 50% 45%;
 }
+
+/* -- VIDOTEACH: Zitat mit Foto im Kasten ---- */
+/* Foto und Name nebeneinander unter einem Zitat (z. B. Preise); die runden Fotos mit
+   weissem Rand werden wie bei den Teamfotos auf den Kreis zugeschnitten. */
+.quote-by { display: flex; align-items: center; gap: .8rem; }
+.quote-by p { margin: 0; }
+.quote-photo--fill { flex: none; clip-path: circle(41% at 50% 45%); transform: scale(1.22); transform-origin: 50% 45%; }
