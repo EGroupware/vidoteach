@@ -2834,3 +2834,9 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
 }
 /* Kacheln mit Rand im VIDOTEACH-Blau (z. B. Vorteile und Standards auf der Startseite) */
 .grid--blue > .card { border-width: 2px; border-color: var(--brand-500); }
+
+/* -- VIDOTEACH: Aufzaehlungen etwas dunkler ---- */
+/* Text der kleinen Haekchen- und Symbollisten im Hellmodus kraeftiger als --text-soft */
+.check-list li, .icon-list li { color: #363f4d; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) :is(.check-list, .icon-list) li { color: var(--text-soft); } }
+:root[data-theme="dark"] :is(.check-list, .icon-list) li { color: var(--text-soft); }
