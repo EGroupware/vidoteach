@@ -2806,3 +2806,11 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
 .quote-by { display: flex; align-items: center; gap: .8rem; }
 .quote-by p { margin: 0; }
 .quote-photo--fill { flex: none; clip-path: circle(41% at 50% 45%); transform: scale(1.22); transform-origin: 50% 45%; }
+
+/* -- VIDOTEACH: Lizenz-Tarife in den Markenfarben ---- */
+/* Die drei Lizenzkarten bekommen je eine Logofarbe als Rand: Blau, Magenta, Orange */
+.price-grid--brand > .price { border-width: 2px; }
+.price-grid--brand > .price:nth-child(1) { border-color: var(--brand-500); }
+.price-grid--brand > .price:nth-child(2) { border-color: var(--accent-500); }
+.price-grid--brand > .price:nth-child(3) { border-color: var(--vt-orange); }
+.price-grid--brand > .price:nth-child(1)::before { background: var(--brand-500); }
