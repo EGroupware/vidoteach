@@ -2783,3 +2783,11 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
 .check-list li::before { background-color: var(--brand-100); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .check-list li::before { background-color: rgba(95, 187, 230, .22); } }
 :root[data-theme="dark"] .check-list li::before { background-color: rgba(95, 187, 230, .22); }
+
+/* -- VIDOTEACH: Liste mit eigenen Symbolen ---- */
+/* Wie die Haekchen-Liste, aber mit passendem Symbol je Punkt (z. B. Datenschutz auf "Funktionen") */
+.icon-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+.icon-list li { display: grid; grid-template-columns: 26px 1fr; gap: .7rem; align-items: start; font-size: var(--fs-sm); }
+.icon-list__icon { width: 26px; height: 26px; color: var(--brand-600); margin-top: -.1rem; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .icon-list__icon { color: var(--brand-300); } }
+:root[data-theme="dark"] .icon-list__icon { color: var(--brand-300); }
