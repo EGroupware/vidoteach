@@ -2832,8 +2832,8 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
   width: 48px; height: 6px; border-radius: 0;
   background: url("/assets/img/vt-bars.svg?v=20261201") center / 100% 100% no-repeat;
 }
-/* Kacheln mit Rand im VIDOTEACH-Blau (z. B. Vorteile und Standards auf der Startseite) */
-.grid--blue > .card { border-width: 2px; border-color: var(--brand-500); }
+/* Kacheln mit Rand im EGroupware-Blau aus dem Logo (z. B. Vorteile und Standards auf der Startseite) */
+.grid--blue > .card { border-width: 2px; border-color: #4177a2; }
 
 /* -- VIDOTEACH: Aufzaehlungen etwas dunkler ---- */
 /* Text der kleinen Haekchen- und Symbollisten im Hellmodus kraeftiger als --text-soft */
