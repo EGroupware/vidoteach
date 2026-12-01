@@ -2816,3 +2816,9 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
 .price-grid--brand > .price:nth-child(1)::before { background: var(--brand-500); }
 /* Support und Extras: Rand im VIDOTEACH-Blau */
 .price-grid--blue > .price { border-width: 2px; border-color: var(--brand-500); }
+
+/* -- VIDOTEACH: Kacheln in den Markenfarben ---- */
+/* Rand reihum in Blau, Magenta und Orange (z. B. Bausteine auf "Funktionen") */
+.grid--brand > .card { border-width: 2px; border-color: var(--brand-500); }
+.grid--brand > .card:nth-child(3n+2) { border-color: var(--accent-500); }
+.grid--brand > .card:nth-child(3n+3) { border-color: var(--vt-orange); }
