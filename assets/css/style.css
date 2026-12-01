@@ -2825,3 +2825,10 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
 .grid--brand > .quote { border: 2px solid var(--brand-500); border-radius: var(--r-md); }
 .grid--brand > .quote:nth-child(3n+2) { border-color: var(--accent-500); }
 .grid--brand > .quote:nth-child(3n+3) { border-color: var(--vt-orange); }
+
+/* -- VIDOTEACH: Farbbalken vor den Labels ---- */
+/* Statt des kurzen Strichs steht vor jedem Label (eyebrow) die Zeitleisten-Grafik aus dem Logo-Umfeld */
+.eyebrow::before, .section--dark .eyebrow::before, #kundenstimmen .eyebrow::before {
+  width: 48px; height: 6px; border-radius: 0;
+  background: url("/assets/img/vt-bars.svg?v=20261201") center / 100% 100% no-repeat;
+}
