@@ -2791,3 +2791,11 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
 .icon-list__icon { width: 26px; height: 26px; color: var(--brand-600); margin-top: -.1rem; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .icon-list__icon { color: var(--brand-300); } }
 :root[data-theme="dark"] .icon-list__icon { color: var(--brand-300); }
+
+/* -- VIDOTEACH: Teamfotos ---- */
+/* Die Fotos sind bereits rund mit weissem Rand gespeichert. Das Bild wird vergroessert und
+   auf den Fotokreis zugeschnitten, damit das Gesicht den Kreis ganz fuellt. */
+.person__photo:not(.person__initials) {
+  border: 0; background: none;
+  clip-path: circle(41% at 50% 45%); transform: scale(1.22); transform-origin: 50% 45%;
+}
