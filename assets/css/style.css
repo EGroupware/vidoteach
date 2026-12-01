@@ -2814,3 +2814,5 @@ main .section .prose--legal h2 + p { font-size: var(--fs-sm); line-height: inher
 .price-grid--brand > .price:nth-child(2) { border-color: var(--accent-500); }
 .price-grid--brand > .price:nth-child(3) { border-color: var(--vt-orange); }
 .price-grid--brand > .price:nth-child(1)::before { background: var(--brand-500); }
+/* Support und Extras: Rand im VIDOTEACH-Blau */
+.price-grid--blue > .price { border-width: 2px; border-color: var(--brand-500); }
