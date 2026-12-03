@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="de" data-theme-init>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entwicklung – VIDOTEACH</title>
+  <meta name="description" content="VIDOTEACH wird in Zusammenarbeit von RPTU und EGroupware als Erweiterung für videogestütztes Lernen und Lehren entwickelt und fachdidaktisch begleitet.">
+  <link rel="canonical" href="https://www.vidoteach.de/de/entwicklung/">
+  <link rel="alternate" hreflang="de" href="https://www.vidoteach.de/de/entwicklung/">
+  <link rel="alternate" hreflang="en" href="https://www.vidoteach.de/en/development/">
+  <link rel="alternate" hreflang="x-default" href="https://www.vidoteach.de/en/development/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VIDOTEACH">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Entwicklung – VIDOTEACH">
+  <meta property="og:description" content="VIDOTEACH wird in Zusammenarbeit von RPTU und EGroupware als Erweiterung für videogestütztes Lernen und Lehren entwickelt und fachdidaktisch begleitet.">
+  <meta property="og:url" content="https://www.vidoteach.de/de/entwicklung/">
+  <meta property="og:image" content="https://www.vidoteach.de/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#006d9e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/uploads/fbrfg/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/uploads/fbrfg/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/uploads/fbrfg/apple-touch-icon.png">
+  <link rel="preload" href="/assets/css/style.css?v=20261201n" as="style">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261201n">
+  <script>
+    (function(){try{var t=localStorage.getItem("vidoteach-theme");
+    var s=localStorage.getItem("vidoteach-theme-sys"),c=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";if((t==="dark"||t==="light")&&s===c){document.documentElement.setAttribute("data-theme",t);}else if(t){localStorage.removeItem("vidoteach-theme");localStorage.removeItem("vidoteach-theme-sys");}}catch(e){}})();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Haupt&shy;inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/de/">
+        <img class="brand-light" src="/assets/img/vidoteach-logo.svg?v=20261120b" alt="VIDOTEACH" width="180" height="29" fetchpriority="high">
+        <img class="brand-dark" src="/assets/img/vidoteach-logo-invert.svg?v=20261120b" alt="" aria-hidden="true" width="180" height="29">
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-links" id="primary-nav">
+        <li><a href="/de/funktionen/">Funktionen</a></li>
+        <li><a href="/de/entwicklung/" aria-current="page">Entwicklung</a></li>
+        <li><a href="/de/forschung/">Forschung</a></li>
+        <li><a href="/de/preise/">Preise</a></li>
+          <li class="nav-cta"><a class="btn btn--primary" href="/de/kontakt/">Kontakt</a></li>
+          <li class="nav-theme">
+            <button class="theme-toggle-inline" type="button">
+              <span class="i-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 13.4A9 9 0 1 1 10.6 3a7 7 0 0 0 10.4 10.4z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.8v2.4M12 19.8v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M1.8 12h2.4M19.8 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg></span>
+              <span>Farbschema wechseln</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Sprache"><a href="/de/entwicklung/" hreflang="de" lang="de" data-set-lang="de" aria-current="true">DE</a><a href="/en/development/" hreflang="en" lang="en" data-set-lang="en">EN</a></div>
+        <button class="theme-toggle" type="button" aria-label="Farbschema wechseln" data-label-dark="Farbschema wechseln" data-label-light="Farbschema wechseln">
+          <span class="i-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 13.4A9 9 0 1 1 10.6 3a7 7 0 0 0 10.4 10.4z"/></svg></span><span class="i-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.8v2.4M12 19.8v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M1.8 12h2.4M19.8 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg></span>
+        </button>
+        <a class="btn btn--primary btn--sm" href="/de/kontakt/">Kontakt</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menü öffnen">
+          <span class="i-menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg></span><span class="i-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero page-hero--split">
+      <div class="wrap page-hero__grid">
+        <div>
+          <span class="eyebrow">Entwicklung</span>
+          <h1>Kooperationen, Entwicklung und Geschichte</h1>
+          <p class="lead">Die Weiterentwicklung und Integration in EGroupware erfolgt aktuell im Rahmen einer Zusammenarbeit zwischen der RPTU und EGroupware. Ziel ist die Schaffung einer wissenschaftlich fundierten Lernplattform.</p>
+        </div>
+        <div class="hero-shot">
+          <figure class="shot"><img src="/assets/uploads/2023/08/VIDEOTEACH_Schuelerinnen_2-10.webp" alt="Schülerinnen arbeiten mit VIDOTEACH" srcset="/assets/uploads/2023/08/VIDEOTEACH_Schuelerinnen_2-10-480x419.webp 480w, /assets/uploads/2023/08/VIDEOTEACH_Schuelerinnen_2-10-980x855.webp 980w, /assets/uploads/2023/08/VIDEOTEACH_Schuelerinnen_2-10-1280x1116.webp 1280w, /assets/uploads/2023/08/VIDEOTEACH_Schuelerinnen_2-10.webp 1407w" sizes="(min-width: 900px) 520px, 100vw" width="1407" height="1227" fetchpriority="high" decoding="async"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Partner</span>
+          <h2>VIDOTEACH-Partner</h2>
+        </div>
+        <div class="grid grid-2">
+          <article class="partner reveal">
+            <div class="partner__logo"><img src="/assets/uploads/2023/11/RPTU_Logo_1c-1.png" alt="RPTU" srcset="/assets/uploads/2023/11/RPTU_Logo_1c-1-480x191.webp 480w, /assets/uploads/2023/11/RPTU_Logo_1c-1-980x390.webp 980w, /assets/uploads/2023/11/RPTU_Logo_1c-1-1280x509.webp 1280w, /assets/uploads/2023/11/RPTU_Logo_1c-1.png 1308w" sizes="240px" width="1308" height="520" loading="lazy" decoding="async"></div>
+            <div class="partner__body">
+              <div class="partner__meta"><span class="st-badge st-badge--info">FACHDIDAKTIK</span></div>
+              <h3>Rheinland-Pfälzische Technische Universität</h3>
+              <p class="partner__firm">Fachdidaktische Weiterentwicklung von VIDOTEACH</p>
+              <p>Die Weiterentwicklung von VIDOTEACH wird über die Kooperation mit der RPTU fachdidaktisch begleitet. Beteiligt sind hierbei Prof. Dr. Christoph Thyssen und Prof. Dr. Leo van Waveren.</p>
+              <p>Nach jedem Lernzyklus mit den Teilnehmenden der RPTU (Lehrende und Studierende) und anderen Anwendern wird das Tool analysiert und entsprechend dem Feedback zu Usability und Lernwirksamkeit weiterentwickelt.</p>
+              <p class="partner__links"><a class="partner__ext" href="https://fd-tech.informatik.uni-kl.de/team/prof-dr-leo-van-waveren" rel="noopener" target="_blank">Prof. Dr. Leo van Waveren</a></p>
+            </div>
+          </article>
+          <article class="partner reveal">
+            <div class="partner__logo"><img src="/assets/uploads/2023/11/Logo_EGroupware_2000px_fargig.png" alt="EGroupware" srcset="/assets/uploads/2023/11/Logo_EGroupware_2000px_fargig-480x96.webp 480w, /assets/uploads/2023/11/Logo_EGroupware_2000px_fargig-980x196.webp 980w, /assets/uploads/2023/11/Logo_EGroupware_2000px_fargig-1280x255.webp 1280w, /assets/uploads/2023/11/Logo_EGroupware_2000px_fargig.png 2000w" sizes="240px" width="2000" height="399" loading="lazy" decoding="async"></div>
+            <div class="partner__body">
+              <div class="partner__meta"><span class="st-badge st-badge--info">SOFTWARE &amp; HOSTING</span></div>
+              <h3>EGroupware GmbH</h3>
+              <p class="partner__firm">Entwicklung, Support, Beratung und Analyse</p>
+              <p>Die EGroupware GmbH ist spezialisiert auf Softwareentwicklung und Cloud Hosting – mit viel Erfahrung. Entwicklung, Hosting und Support am Standort Deutschland gewährleisten ein Maximum an Datenschutz und Souveränität.</p>
+              <p>Mit VIDOTEACH erweitert EGroupware das Angebot an Open-Source-Software um eine wissenschaftlich fundierte Lernplattform. Das erfahrene Entwicklerteam optimiert das Tool stetig und ist Ansprechpartner bei Kundenfragen.</p>
+              <p class="partner__links"><a class="partner__ext" href="https://www.egroupware.org/de/" rel="noopener" target="_blank">egroupware.org</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div class="reveal">
+          <span class="eyebrow">Wissenschaft</span>
+          <h2>Wissenschaftliche Entwicklung</h2>
+          <p class="mt-2">Die wissenschaftliche Entwicklung des Werkzeugs erfolgt durch das Engagement von Prof. Dr. Thyssen und Prof. Dr. van Waveren von der RPTU und M.A. Arash Tolou. Gemeinsam treiben wir Forschung und Innovation voran, um eine qualitativ hochwertige Lösung zu schaffen.</p>
+        </div>
+        <figure class="shot reveal"><img src="/assets/uploads/2023/10/WE_DO_VIDEO_TEACH_7-02.png" alt="We do video teach" srcset="/assets/uploads/2023/10/WE_DO_VIDEO_TEACH_7-02-480x266.webp 480w, /assets/uploads/2023/10/WE_DO_VIDEO_TEACH_7-02-980x544.webp 980w, /assets/uploads/2023/10/WE_DO_VIDEO_TEACH_7-02-1280x710.webp 1280w, /assets/uploads/2023/10/WE_DO_VIDEO_TEACH_7-02.png 1693w" sizes="(min-width: 900px) 520px, 100vw" width="1693" height="939" loading="lazy" decoding="async"></figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Team</span>
+          <h2>VIDOTEACH &amp; RPTU</h2>
+          <p>Kreative Lösungen und sichere Software entstehen bei VIDOTEACH durch die interdisziplinäre Zusammenarbeit verschiedener Beteiligter aus Forschung und Entwicklung – mit den Fachdidaktiken der Rheinland-Pfälzischen Technischen Universität Kaiserslautern-Landau als Partner. Hier einige der Partner*innen und Mitarbeiter*innen, die VIDOTEACH zu dem machen, was es ist.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card person reveal">
+            <img class="person__photo" src="/assets/uploads/2023/11/bb_egroupware-150x150.webp" alt="Birgit Becker" srcset="/assets/uploads/2023/11/bb_egroupware-150x150.webp 150w, /assets/uploads/2023/11/bb_egroupware-300x300.webp 300w, /assets/uploads/2023/11/bb_egroupware.webp 360w" sizes="64px" width="64" height="64" loading="lazy" decoding="async">
+            <div>
+              <h3>Birgit Becker</h3>
+              <p class="person__role">Analyse &amp; Beratung</p>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img class="person__photo" src="/assets/uploads/2025/02/Nathan_round-150x150.webp" alt="Nathan Gray" srcset="/assets/uploads/2025/02/Nathan_round-150x150.webp 150w, /assets/uploads/2025/02/Nathan_round-300x300.webp 300w, /assets/uploads/2025/02/Nathan_round.webp 360w" sizes="64px" width="64" height="64" loading="lazy" decoding="async">
+            <div>
+              <h3>Nathan Gray</h3>
+              <p class="person__role">Software-Entwicklung</p>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img class="person__photo" src="/assets/uploads/2023/11/arash_tolou_round-150x150.webp" alt="Arash Tolou" srcset="/assets/uploads/2023/11/arash_tolou_round-150x150.webp 150w, /assets/uploads/2023/11/arash_tolou_round-300x300.webp 300w, /assets/uploads/2023/11/arash_tolou_round.webp 360w" sizes="64px" width="64" height="64" loading="lazy" decoding="async">
+            <div>
+              <h3>Arash Tolou</h3>
+              <p class="person__role">Requirements Engineering &amp; wissenschaftliche Entwicklung</p>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img class="person__photo" src="/assets/uploads/2023/11/thyssen_round-150x150.webp" alt="Prof. Dr. Christoph Thyssen" srcset="/assets/uploads/2023/11/thyssen_round-150x150.webp 150w, /assets/uploads/2023/11/thyssen_round-300x300.webp 300w, /assets/uploads/2023/11/thyssen_round.webp 360w" sizes="64px" width="64" height="64" loading="lazy" decoding="async">
+            <div>
+              <h3>Prof. Dr. Christoph Thyssen</h3>
+              <p class="person__role">Fachdidaktik Biologie, Leitung wissenschaftliche Entwicklung</p>
+            </div>
+          </article>
+          <article class="card person reveal">
+            <img class="person__photo" src="/assets/uploads/2023/11/vanwaveren_round-150x150.webp" alt="Prof. Dr. Leo van Waveren" srcset="/assets/uploads/2023/11/vanwaveren_round-150x150.webp 150w, /assets/uploads/2023/11/vanwaveren_round-300x300.webp 300w, /assets/uploads/2023/11/vanwaveren_round.webp 360w" sizes="64px" width="64" height="64" loading="lazy" decoding="async">
+            <div>
+              <h3>Prof. Dr. Leo van Waveren</h3>
+              <p class="person__role">RPTU, Fachdidaktik Technik, Partner wissenschaftliche Entwicklung</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap-narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">Die Wurzeln des Lern-Video-Tools</span>
+          <h2>Geschichte &amp; Namensgebung</h2>
+        </div>
+        <div class="prose reveal">
+          <p>Die Wurzeln von VIDOTEACH reichen bis zum Projekt „ViKoLe“ an der Rheinland-Pfälzischen Technischen Universität (RPTU) zurück, wo der erste Baustein des Tools als kleine technische Lösung entwickelt wurde. Der Einstieg der EGroupware GmbH eröffnete neue Optionen und führte zu einer eigenständigen Forschung und Entwicklung.</p>
+          <p>Während einer temporären, projektbezogenen Kooperation mit der Universität Tübingen in Sachen Entwicklung wurde das Tool vorübergehend als „LivefeedbackPlus“ bekannt.</p>
+          <p>Im Anschluss liefen Forschung und Entwicklung unter dem Projektnamen „smallPART“ weiter. Schließlich erhielt das interaktive Video-Tool seinen endgültigen Namen VIDOTEACH. Gleichzeitig wurde die Option, Lehrenden live Feedback zu ihrem Vortrag zu geben, erfolgreich in die Lösung integriert.</p>
+          <p>Diese Entwicklungen spiegeln die kontinuierliche Anpassung und Verbesserung unseres Tools an die Bedürfnisse der Bildungsgemeinschaft wider. Ergebnis ist ein Lern-Video-Tool, das auf aktuellen wissenschaftlichen Erkenntnissen aus dem Bereich der Didaktik basiert.</p>
+        </div>
+        <p class="mt-3"><a class="link-arrow" href="/de/funktionen/">Funktionen entdecken</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-brand" href="/de/">
+            <img src="/assets/img/vidoteach-logo-invert.svg?v=20261120b" alt="VIDOTEACH" width="180" height="29" loading="lazy">
+          </a>
+          <p>Das interaktive Video-Tool für Schule und Hoch&shy;schule – entwickelt von der EGroupware GmbH in Kooperation mit der Rheinland-Pfälzischen Technischen Universität (RPTU).</p>
+        </div>
+      <div>
+        <h2 class="footer-h">VIDOTEACH</h2>
+        <ul>
+          <li><a href="/de/funktionen/">Funktionen</a></li>
+          <li><a href="/de/entwicklung/">Entwicklung</a></li>
+          <li><a href="/de/forschung/">Forschung</a></li>
+          <li><a href="/de/preise/">Preise</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Kontakt</h2>
+        <ul>
+          <li><a href="/de/kontakt/">Kontakt&shy;formular</a></li>
+          <li><a href="mailto:hallo@vidoteach.de">hallo@vidoteach.de</a></li>
+          <li><a href="https://www.egroupware.org/de/" rel="noopener">EGroupware</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Rechtliches</h2>
+        <ul>
+          <li><a href="/de/impressum/">Impressum</a></li>
+          <li><a href="/de/datenschutz/">Daten&shy;schutz</a></li>
+        </ul>
+      </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> EGroupware GmbH. Alle Rechte vorbehalten.</p>
+        <nav class="footer-social" aria-label="Social Media"><a href="https://de.linkedin.com/company/egroupware-gmbh" target="_blank" rel="noopener" aria-label="EGroupware bei LinkedIn"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg?v=20261120b#linkedin"/></svg></a><a href="https://fosstodon.org/@EGroupware" target="_blank" rel="noopener" aria-label="EGroupware bei Mastodon"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg?v=20261120b#mastodon"/></svg></a><a href="https://bsky.app/profile/egroupware.org" target="_blank" rel="noopener" aria-label="EGroupware bei Bluesky"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg?v=20261120b#bluesky"/></svg></a><a href="https://www.youtube.com/user/EGroupware" target="_blank" rel="noopener" aria-label="EGroupware bei YouTube"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg?v=20261120b#youtube"/></svg></a><a href="https://www.facebook.com/EGroupware" target="_blank" rel="noopener" aria-label="EGroupware bei Facebook"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg?v=20261120b#facebook"/></svg></a><a href="https://github.com/EGroupware/egroupware" target="_blank" rel="noopener" aria-label="EGroupware bei GitHub"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg?v=20261120b#github"/></svg></a><a href="https://help.egroupware.org/" target="_blank" rel="noopener" aria-label="EGroupware Community-Forum"><svg aria-hidden="true" focusable="false"><use href="/assets/img/social.svg?v=20261120b#egroupware"/></svg></a></nav>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js?v=20261120b" defer></script>
+</body>
+</html>
